@@ -1,0 +1,8 @@
+{
+  "username": "<YOUR EMAIL>",
+  "password": "<YOUR PASSWORD",
+  "spin": 1234,
+  "UDP_receiver_ip": "<YOUR UDP RECEIVER / MINISERVER IP>",
+  "UDP_receiver_port": 1111,
+  "wait": 1200
+}

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VirtualOut Title="My-Skoda-UDP-Event-Bridge" Comment="" Address="/dev/udp/IP/PORT" CmdInit="" HintText="" CloseAfterSend="true" CmdSep="">
+	<Info templateType="3" minVersion="16000610"/>
+	<VirtualOutCmd Title="Aktiv" Comment="" CmdOnMethod="GET" CmdOffMethod="GET" CmdOn="active/1" CmdOnHTTP="" CmdOnPost="" CmdOff="active/0" CmdOffHTTP="" CmdOffPost="" CmdAnswer="" HintText="" Analog="false" Repeat="0" RepeatRate="0"/>
+	<VirtualOutCmd Title="Charging" Comment="" CmdOnMethod="GET" CmdOffMethod="GET" CmdOn="charging/1" CmdOnHTTP="" CmdOnPost="" CmdOff="charging/0" CmdOffHTTP="" CmdOffPost="" CmdAnswer="" HintText="120s Abfrageintervall" Analog="false" Repeat="0" RepeatRate="0"/>
+</VirtualOut>
