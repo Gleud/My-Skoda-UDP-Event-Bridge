@@ -11,7 +11,7 @@ The **Skoda UDP Bridge** reads vehicle data from the Škoda Connect cloud (via t
 
 ```
 .
-├── my_scoda_udp_bridge.py          # Main script: fetches data via myskoda, sends UDP updates
+├── my_skoda_udp_bridge.py          # Main script: fetches data via myskoda, sends UDP updates
 ├── last_vehicle_data.json          # Cached vehicle data file (auto‑generated)
 ├── example_config.json             # Example configuration for login & UDP settings
 └── VIU_My-Skoda-UDP-Event-Bridge.xml  # Example Loxone Virtual Input for UDP mapping
@@ -146,7 +146,7 @@ nc -ul 1111
 ```
 Then run the bridge:
 ```bash
-python3 my_scoda_udp_bridge.py
+python3 my_skoda_udp_bridge.py
 ```
 You should see messages like:
 ```
