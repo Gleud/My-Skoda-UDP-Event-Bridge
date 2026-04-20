@@ -219,8 +219,13 @@ async def main():
             async with ClientSession() as session:
                 myskoda = MySkoda(session)
                 logger.info("Connecting to Skoda Connect...")
-                await myskoda.connect(USERNAME, PASSWORD)
-                logger.info("Connection established.")
+                try:
+                    await asyncio.wait_for(myskoda.connect(USERNAME, PASSWORD), timeout=60)
+                    logger.info("Connection established.")
+                except asyncio.TimeoutError:
+                    logger.error("myskoda.connect() timed out after 30s")
+                except Exception:
+                    logger.exception("myskoda.connect() failed")
 
                 # Fahrzeug finden
                 while True:
